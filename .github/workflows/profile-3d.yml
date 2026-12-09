@@ -21,6 +21,8 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+      - name: Add running wave animation to night view
+        run: python3 profile-3d-contrib/animate-night-view.py
       - name: Commit & Push 3D Graphs
         run: |
           git config user.name "github-actions[bot]"
