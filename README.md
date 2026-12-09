@@ -16,10 +16,10 @@
 
 ---
 
-### 🏆 3D GitHub Achievements & Trophies
+### 🏆 Achievement Trophies
 
 <div align="center">
-  <img src="https://github-profile-trophy-nu.vercel.app/?username=rsvmusabb&theme=onedark&no-bg=true&margin-w=4" alt="3D GitHub Trophies" width="100%"/>
+  <img src="https://github-profile-trophy-nu.vercel.app/?username=rsvmusabb&theme=onedark&no-bg=true&margin-w=4" alt="Achievement Trophies" width="100%"/>
 </div>
 
 ---
@@ -48,11 +48,11 @@ motto: "Keep learning, keep building, keep innovating."
 
 <div align="center">
 
-[![dhoells-wabot](https://github-readme-stats.vercel.app/api/pin/?username=rsvmusabb&repo=dhoells-wabot&theme=tokyonight&hide_border=true)](https://github.com/rsvmusabb/dhoells-wabot)
-[![agent-claryn](https://github-readme-stats.vercel.app/api/pin/?username=rsvmusabb&repo=agent-claryn&theme=tokyonight&hide_border=true)](https://github.com/rsvmusabb/agent-claryn)
+<a href="https://github.com/rsvmusabb/dhoells-wabot"><img src="https://opengraph.githubassets.com/1/rsvmusabb/dhoells-wabot" width="49%" alt="dhoells-wabot"/></a>
+<a href="https://github.com/rsvmusabb/agent-claryn"><img src="https://opengraph.githubassets.com/1/rsvmusabb/agent-claryn" width="49%" alt="agent-claryn"/></a>
 
-[![vclass-submit](https://github-readme-stats.vercel.app/api/pin/?username=rsvmusabb&repo=vclass-submit&theme=tokyonight&hide_border=true)](https://github.com/rsvmusabb/vclass-submit)
-[![VclassApk](https://github-readme-stats.vercel.app/api/pin/?username=rsvmusabb&repo=VclassApk&theme=tokyonight&hide_border=true)](https://github.com/rsvmusabb/VclassApk)
+<a href="https://github.com/rsvmusabb/vclass-submit"><img src="https://opengraph.githubassets.com/1/rsvmusabb/vclass-submit" width="49%" alt="vclass-submit"/></a>
+<a href="https://github.com/rsvmusabb/VclassApk"><img src="https://opengraph.githubassets.com/1/rsvmusabb/VclassApk" width="49%" alt="VclassApk"/></a>
 
 </div>
 
@@ -102,13 +102,13 @@ motto: "Keep learning, keep building, keep innovating."
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rsvmusabb&show_icons=true&theme=tokyonight&hide_border=true&title_color=f5c2e7&icon_color=cba6f7&text_color=cdd6f4&bg_color=181825" height="155" alt="GitHub Stats"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rsvmusabb&theme=tokyonight" height="155" alt="GitHub Stats"/>
   <img src="https://streak-stats.demolab.com/?user=rsvmusabb&theme=tokyonight&hide_border=true&ring=cba6f7&fire=f5c2e7&currStreakNum=cdd6f4" height="155" alt="GitHub Streak"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rsvmusabb&layout=compact&theme=tokyonight&hide_border=true&title_color=f5c2e7&text_color=cdd6f4&bg_color=181825" height="155" alt="Top Languages"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rsvmusabb&theme=tokyonight" height="155" alt="Top Languages"/>
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rsvmusabb&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rsvmusabb&theme=tokyonight" width="100%" alt="Contribution Activity Graph"/>
 </div>
 
 ---
