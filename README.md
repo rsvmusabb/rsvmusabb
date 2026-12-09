@@ -91,10 +91,10 @@ motto: "Keep learning, keep building, keep innovating."
 
 ---
 
-### 🏙️ 3D Isometric Contribution City
+### 🏙️ Contribution City
 
 <div align="center">
-  <img src="profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D Isometric Contribution Graph (Night View)" onerror="this.style.display='none'"/>
+  <img src="profile-3d-contrib/profile-night-view.svg" width="100%" alt="Contribution Graph (Night View)" onerror="this.style.display='none'"/>
 </div>
 
 ---
